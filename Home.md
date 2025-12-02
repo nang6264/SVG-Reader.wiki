@@ -41,9 +41,9 @@ Nhiệm vụ Cụ thể:
 
 -Thiết kế Lớp Ma trận: Tạo lớp hoặc cấu trúc TransformMatrix để lưu trữ ma trận biến đổi đồng nhất 
 -Toán học Biến đổi: Triển khai các hàm tạo ma trận cho ba phép biến hình:
-    + translate(x, y) (tịnh tiến)
-    + rotate(d) (xoay theo độ)
-    + scale(d) hoặc scale(x, y) (thay đổi tỉ lệ)
+    + translate(x, y) (tịnh tiến).
+    + rotate(d) (xoay theo độ).
+    + scale(d) hoặc scale(x, y) (thay đổi tỉ lệ).
 - Phân tích Cú pháp transform: Viết hàm để phân tích chuỗi thuộc tính transform (ví dụ: "translate(-100, 200)" ). Hàm này phải xử lý việc nhân tích lũy các ma trận theo đúng thứ tự khai báo.
 - Tích hợp Hiển thị: Cập nhật lớp cơ sở SVGElement và phương thức Render() để áp dụng ma trận biến đổi tổng hợp lên tất cả các tọa độ của hình trước khi vẽ.
 Member 2:
