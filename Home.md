@@ -37,7 +37,7 @@ Member 4:
 
 Member 1:
 
- bổ sung và hiện thực hóa thuộc tính transform cho tất cả các đối tượng hình học. ây dựng hệ thống ma trận biến đổi và tích hợp nó vào quá trình hiển thị.
+ Bổ sung và hiện thực hóa thuộc tính transform cho tất cả các đối tượng hình học. Xây dựng hệ thống ma trận biến đổi và tích hợp nó vào quá trình hiển thị.
 Nhiệm vụ Cụ thể:
 
 -Thiết kế Lớp Ma trận: Tạo lớp hoặc cấu trúc TransformMatrix để lưu trữ ma trận biến đổi đồng nhất 
