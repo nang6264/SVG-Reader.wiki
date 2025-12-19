@@ -87,7 +87,47 @@ Nhiệm vụ Cụ thể:
 
 Member 1: Xử lý Linear Gradient
 
-phụ trách: Đào Ngọc Hưng -24120325
-nhiệm vụ chính: Đọc và parse thẻ <linearGradient> và các thẻ <stop> bên trong từ file SVG.
+phụ trách: Đào Ngọc Hưng -24120319
+
+deadline: 23:59 ngày 25/12/2025
+
+nhiệm vụ chính:
+ Đọc và parse thẻ < linearGradient > và các thẻ <stop> bên trong từ file SVG.
 Xử lý các thuộc tính: x1, y1, x2, y2, offset, stop-color.
 Áp dụng thuật toán tô màu chuyển sắc (gradient) lên các hình cơ bản (rect, circle, path).
+
+Member 2: Xử lý Radial Gradient & Fallback
+ 
+phụ trách: Trương Minh Quang -24120420
+
+deadline: 23:59 ngày 25/12/2025
+
+nhiệm vụ chính: 
+Nghiên cứu cài đặt radialGradient (tô màu tỏa tròn).
+
+Xử lý Fallback: Nếu thư viện đồ họa không hỗ trợ tốt radialGradient, phải viết code để nó tự động chuyển về linearGradient hoặc lấy màu trung bình (solid color) để hình không bị lỗi trắng trơn.
+
+Hỗ trợ Task 1 tối ưu hiệu năng khi render nhiều lớp màu chồng lên nhau.
+
+Member 3: Làm video demo 
+
+phụ trách: Tạ Quang Lân - 24120084
+
+deadline: 23:59 ngày 02/01/2026
+
+Nhiệm vụ chính:
+- Dựng video demo thể hiện được 5 test cases:  Apple, Chrome, Firefox, Instagram, HCMUS
+- Show được các tính năng nổi bật: Xử lý đồ họa Vector phức tạp, Xử lý màu sắc nâng cao, Kiến trúc phần mềm chuẩn OOP, Khả năng tương thích thực tế....
+- Hỗ trợ Member 4 viết báo cáo 
+Member 4: Xử lý test cases, debug, báo cáo đồ án
+
+phụ trách: Nguyễn Quang Huy - 24120325
+
+deadline: 23:59 ngày 02/01/2026
+
+Nhiệm vụ chính: 
+- xử lí test cases của đồ án 
+- debug các lỗi cụ thể
+- viết báo cáo
+- hỗ trợ Member 3 xây dựng video demo
+
