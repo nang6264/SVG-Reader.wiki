@@ -88,9 +88,6 @@ Nhiệm vụ Cụ thể:
 Member 1: Xử lý Linear Gradient
 
 phụ trách: Đào Ngọc Hưng -24120325
-
 nhiệm vụ chính: Đọc và parse thẻ <linearGradient> và các thẻ <stop> bên trong từ file SVG.
-
 Xử lý các thuộc tính: x1, y1, x2, y2, offset, stop-color.
-
 Áp dụng thuật toán tô màu chuyển sắc (gradient) lên các hình cơ bản (rect, circle, path).
