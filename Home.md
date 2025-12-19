@@ -123,7 +123,7 @@ Member 4: Xử lý test cases, debug, báo cáo đồ án
 
 phụ trách: Nguyễn Quang Huy - 24120325
 
-deadline: 23:59 ngày 02/01/2026
+deadline: 23:59 ngày 05/01/2026
 
 Nhiệm vụ chính: 
 - xử lí test cases của đồ án 
